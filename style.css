@@ -1,0 +1,22 @@
+/* style.css */
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* баландии экран */
+  background-color: #1e1e2f; /* ранги заминаи торик */
+  font-family: 'Arial', sans-serif;
+  margin: 0;
+}
+
+.clock {
+  color: #ffffff; /* ранги матн сафед */
+  font-size: 4rem; /* андозаи калони соат */
+  background-color: #28293d; /* замина барои соат */
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.5), 0 0 20px rgba(255, 255, 255, 0.2);
+  text-align: center;
+  letter-spacing: 2px;
+}
